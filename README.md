@@ -32,7 +32,7 @@ For car displays with Android 8 or newer. About 3.6 MB, no ads, no account. Free
 - **Signals and cameras**: traffic signals, speed cameras, toll booths and railway crossings on the way, as far as OpenStreetMap knows them. It does not know all of them, so do not rely on it. Where such warnings are not allowed, turn them off in Settings.
 - **Music**: your own songs from a USB stick or storage, Spotify, YouTube Music, Bluetooth and the radio. Swipe the music card to go from one to the next.
 - **Calls**: a slim bar at the top, over any app.
-- **Prayer times**: the next one under the date, worked out without internet.
+- **Prayer times** of the city you are in: the next one stands under the date. They change by themselves when you drive to another city, and need no internet.
 - **The car itself**: reminders for oil, token tax and insurance.
 - **Android Auto**: with a cable or without one. Safar sets it up and shows what has to be done on the phone.
 - **Quiet start**: nothing plays until you press play. A switch in Settings lets the music carry on instead.
@@ -80,7 +80,7 @@ Nothing is collected. Safar talks to these services:
 
 - [OpenFreeMap](https://openfreemap.org) for the map around you and along your way.
 - [Open-Meteo](https://open-meteo.com) for the temperature, and for fog and rain on a longer way. It only gets positions to the nearest 10 km or so.
-- [Photon](https://photon.komoot.io) when you search. It gets what you typed and your position to the nearest 10 m or so. It also names the town where fog begins, and a spot that was sent without a name.
+- [Photon](https://photon.komoot.io) when you search. It gets what you typed and your position to the nearest 10 m or so. It also names the town where fog begins, a spot that was sent without a name, and the town for the prayer times outside Pakistan.
 - [OSRM](https://routing.openstreetmap.de) or [BRouter](https://brouter.de) when you look at a place, when you leave the route on a journey, and for the minutes to Home and Office. They get your position, which way you are driving, and the place.
 - [Overpass](https://overpass.private.coffee) on a journey outside Pakistan, to find the limits, signals and stops on it. It gets the way you are going to drive. In Pakistan nobody is asked, because Safar has the roads with it.
 - GitHub once a day, to see whether there is a new Safar, and when you set up or update Android Auto.
