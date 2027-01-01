@@ -68,7 +68,7 @@ Tried so far in a **Honda City** and a **Honda Civic**. The layout fits itself t
 | Safar's own radio page | yes | no |
 | Apple CarPlay by cable without another app | works in the Civic, not tried in the City yet | no |
 
-Much of versions 0.5 and 0.6 has been tried on a simulated display only, not in a car yet. If you try Safar in another car, open **Settings > Car check** and share a photo of the details in an [issue](https://github.com/wajahatshah-dev/safar-app/issues).
+Version 0.6 has been tried in a parked Honda City: updates, the map, ways, prayer times and sending a place. It has not been on a long drive yet. If you try Safar in another car, open **Settings > Car check** and share a photo of the details in an [issue](https://github.com/wajahatshah-dev/safar-app/issues).
 
 **Android Auto** works through [Open Headunit](https://github.com/andreknieriem/open-headunit), which Safar fetches from its [releases page](https://github.com/andreknieriem/open-headunit/releases) when you ask for it. To connect without a cable, turn the phone's hotspot off, because the phone has to join the display's own Wi-Fi.
 
